@@ -16,6 +16,39 @@ from io import BytesIO
 # ----- Page config -----
 st.set_page_config(page_title="Market Visit Report", layout="wide", initial_sidebar_state="expanded")
 
+# ----- Stylish Company Logo -----
+st.markdown("""
+<style>
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #0f766e, #0b1220);
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0px 3px 15px rgba(0,0,0,0.4);
+}
+.header-logo {
+    height: 60px;
+    margin-right: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #06b6d4;
+}
+.header-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    text-shadow: 0px 0px 10px rgba(6,182,212,0.6);
+}
+</style>
+
+<div class="header-container">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_TV_2022.svg" class="header-logo">
+    <div class="header-title">Meher Traders — Market Visit Report</div>
+</div>
+""", unsafe_allow_html=True)
+
 # ----- Ensure data folder -----
 DATA_DIR = "./data"
 DATA_FILE = os.path.join(DATA_DIR, "market_visits.csv")
